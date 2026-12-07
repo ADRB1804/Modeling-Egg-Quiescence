@@ -45,8 +45,4 @@ Los notebooks usan rutas relativas, por lo que deben ejecutarse desde la carpeta
 ## Datos
 
 `Prueba_parametros_1mm.ipynb` necesita `ASU2021.csv`, `ASU2022.csv` y `ASU2023.csv` en `data/`.
-Los demás notebooks no usan datos externos. Detalles del formato en [`data/README.md`](data/README.md).
-
-## Licencia y cita
-
-Pendiente de definir por los autores.
+Los demás notebooks no usan datos externos.
