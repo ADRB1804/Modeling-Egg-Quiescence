@@ -1,5 +1,6 @@
 # Datos climáticos
 
+Datos tomados de la NOAA
 `notebooks/Prueba_parametros_1mm.ipynb` lee tres archivos desde esta carpeta:
 
 - `ASU2021.csv`
