@@ -15,6 +15,3 @@ Cada archivo debe tener, al menos, las columnas:
 
 Se esperan **8 registros por día** (el notebook los agrupa en días: temperatura
 promedio y precipitación total).
-
-Estos archivos no están incluidos en el repositorio. Colócalos aquí antes de
-ejecutar el notebook.
